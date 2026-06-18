@@ -16,7 +16,7 @@ const LIFE_EVENTS = {
     emoji: '🏠',
     label: 'Home Purchase Intent',
     description: 'Planning to buy a home. Let\'s find the best financing strategy for you.',
-    color: '#E31E24',
+    color: '#1A3C7A',
   },
   PLANNING_FOR_FAMILY: {
     id: 'planning_for_family',

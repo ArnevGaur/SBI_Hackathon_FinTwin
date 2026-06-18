@@ -4,7 +4,7 @@ import {
 } from 'recharts';
 import { formatINRCompact } from '../utils/financialEngine';
 
-const COLORS = ['#E31E24', '#1A1A2E', '#FF6B6B', '#6B7280', '#3B82F6'];
+const COLORS = ['#1A3C7A', '#00B5EF', '#10B981', '#94A3B8', '#8B5CF6'];
 
 function CustomTooltip({ active, payload, label }) {
   if (!active || !payload) return null;
@@ -35,7 +35,7 @@ export default function ProjectionChart({ data, type = 'line', dataKeys = [], la
       <ResponsiveContainer width="100%" height={220}>
         {type === 'line' ? (
           <LineChart data={data} margin={{ top: 5, right: 10, left: 10, bottom: 5 }}>
-            <CartesianGrid strokeDasharray="3 3" stroke="#F0E0E0" />
+            <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
             <XAxis
               dataKey={xKey}
               tick={{ fontSize: 11, fill: '#6B7280' }}
@@ -69,7 +69,7 @@ export default function ProjectionChart({ data, type = 'line', dataKeys = [], la
           </LineChart>
         ) : (
           <BarChart data={data} margin={{ top: 5, right: 10, left: 10, bottom: 5 }}>
-            <CartesianGrid strokeDasharray="3 3" stroke="#F0E0E0" />
+            <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
             <XAxis
               dataKey={xKey}
               tick={{ fontSize: 11, fill: '#6B7280' }}

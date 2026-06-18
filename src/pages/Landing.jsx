@@ -6,19 +6,19 @@ const features = [
     icon: <Sparkles size={28} />,
     title: 'Scenario Simulation',
     description: 'Ask "What if?" questions about loans, investments, and life events. See real projections powered by financial models.',
-    color: '#E31E24',
+    color: '#1A3C7A',
   },
   {
     icon: <Target size={28} />,
     title: 'Life Event Detection',
     description: 'FinTwin detects your financial life stage and tailors advice for home buying, retirement, education planning, and more.',
-    color: '#1A1A2E',
+    color: '#2B5EA7',
   },
   {
     icon: <Shield size={28} />,
     title: 'Zero Hallucination AI',
     description: 'Every projection is grounded in real financial math — SIP compounding, EMI calculations, and Monte Carlo simulations.',
-    color: '#B71C1C',
+    color: '#00B5EF',
   },
 ];
 
@@ -94,11 +94,11 @@ export default function Landing() {
                 <div>
                   <p>Your EMI would be ₹34,716/mo. With your current savings rate, your corpus at 60 would be ₹1.2Cr vs ₹2.1Cr without the loan.</p>
                   <div className="hero-mockup-chart">
-                    <div className="hero-mockup-bar" style={{ height: '80%', background: '#E31E24' }} />
-                    <div className="hero-mockup-bar" style={{ height: '45%', background: '#FF6B6B' }} />
-                    <div className="hero-mockup-bar" style={{ height: '90%', background: '#1A1A2E' }} />
-                    <div className="hero-mockup-bar" style={{ height: '60%', background: '#E31E24' }} />
-                    <div className="hero-mockup-bar" style={{ height: '100%', background: '#1A1A2E' }} />
+                    <div className="hero-mockup-bar" style={{ height: '80%', background: '#1A3C7A' }} />
+                    <div className="hero-mockup-bar" style={{ height: '45%', background: '#00B5EF' }} />
+                    <div className="hero-mockup-bar" style={{ height: '90%', background: '#2B5EA7' }} />
+                    <div className="hero-mockup-bar" style={{ height: '60%', background: '#00B5EF' }} />
+                    <div className="hero-mockup-bar" style={{ height: '100%', background: '#1A3C7A' }} />
                   </div>
                 </div>
               </div>
